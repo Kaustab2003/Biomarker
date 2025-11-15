@@ -1,0 +1,39 @@
+==================================================
+BIOMARKER HEALTH CLASSIFICATION REPORT
+==================================================
+
+Model Accuracy: 67.92%
+
+Dataset Information:
+- Total samples: 1200
+- Features: 10
+- Classes: 2
+- Training samples: 960
+- Test samples: 240
+
+Feature Importance (Top 10):
+- fasting_glucose: 0.1250
+- triglycerides: 0.1221
+- c_reactive_protein: 0.1206
+- hdl_cholesterol: 0.1130
+- ldl_cholesterol: 0.1106
+- platelet_count: 0.1093
+- wbc_count: 0.0979
+- creatinine: 0.0965
+- troponin_level: 0.0931
+- ekg_result_Normal: 0.0119
+
+Classification Report:
+              precision    recall  f1-score   support
+
+          No       0.72      0.90      0.80       170
+         Yes       0.37      0.14      0.21        70
+
+    accuracy                           0.68       240
+   macro avg       0.54      0.52      0.50       240
+weighted avg       0.62      0.68      0.63       240
+
+Model Parameters:
+- n_estimators: 100
+- max_depth: 10
+- random_state: 42
